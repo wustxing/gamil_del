@@ -1,0 +1,7 @@
+{
+  "name": "gmail-page-delete",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node gmail-delete.js" },
+  "dependencies": { "playwright": "^1.54.1" }
+}
